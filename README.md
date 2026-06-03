@@ -1,4 +1,4 @@
-# 🎯 CountVox — Real-time People Detection & Analytics System
+# 🎯 MiraCount — Real-time People Detection & Analytics System
 
 > **商用展開済み** | Deployed to **~50 locations in Japan** | **~200 cameras** operating daily
 
@@ -12,7 +12,7 @@
 
 ## 📌 Overview
 
-**CountVox** is a production-grade AI surveillance and analytics system that detects and tracks people in real-time from IP camera feeds. Developed at VTM Co., Ltd. and commercially deployed to **Avix Inc. (Japan)** for digital signage projects.
+**MiraCount** is a production-grade AI surveillance and analytics system that detects and tracks people in real-time from IP camera feeds. Developed at VTM Co., Ltd. and commercially deployed to **Avix Inc. (Japan)** for digital signage projects.
 
 ```
 IP Camera / Video File
@@ -47,7 +47,7 @@ IP Camera / Video File
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│                   CountVox Client                    │
+│                   MiraCount Client                    │
 │  ┌──────────┐  ┌──────────┐  ┌──────────────────┐  │
 │  │ Camera 1 │  │ Camera 2 │  │  Camera 3 / 4    │  │
 │  └────┬─────┘  └────┬─────┘  └────────┬─────────┘  │
@@ -62,7 +62,7 @@ IP Camera / Video File
 └─────────────────────────────────────────────────────┘
                       ↓ REST API
 ┌─────────────────────────────────────────────────────┐
-│                  CountVox Server                     │
+│                  MiraCount Server                     │
 │  CakePHP + JWT Auth + MySQL + Redis + Socket.IO     │
 │                      ↓                              │
 │         ┌────────────────────────┐                  │
@@ -141,7 +141,7 @@ Uptime:               99%+ via auto-restart monitoring
 ## 📁 Repository Structure
 
 ```
-countvox/
+MiraCount/
 ├── detection/              # Python detection engine
 │   ├── main.py             # Entry point
 │   ├── detector.py         # YOLOv5 inference
