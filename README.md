@@ -12,7 +12,7 @@
 
 ## 📌 Overview
 
-**MiraCount** is a production-grade AI surveillance and analytics system that detects and tracks people in real-time from IP camera feeds. Developed at VTM Co., Ltd. and commercially deployed to **Avix Inc. (Japan)** for digital signage projects.
+**MiraCount** is a production-grade AI surveillance and analytics system that detects and tracks people in real-time from IP camera feeds. Developed at ABC Co., Ltd. and commercially deployed to **ABC Inc. (Japan)** for digital signage projects.
 
 ```
 IP Camera / Video File
@@ -112,7 +112,7 @@ Locations deployed:   ~50 sites across Japan
 Cameras per site:      4 cameras
 Total cameras:        ~200 cameras operating simultaneously
 Operating hours:       10:00 – 22:00 daily (12 hours/day)
-Commercial client:     Avix Inc. (Japan) — digital signage projects
+Commercial client:     ABC Inc. (Japan) — digital signage projects
 License model:         Commercial license (ongoing)
 Uptime:               99%+ via auto-restart monitoring
 ```
@@ -134,7 +134,7 @@ Uptime:               99%+ via auto-restart monitoring
 - Designed the complete detection-to-dashboard pipeline
 - Implemented zone management with Fabric.js canvas editor
 - Set up monitoring system with auto-restart and alert notifications
-- Coordinated with Japanese client (Avix) for requirements and reviews (Japanese/English)
+- Coordinated with Japanese client (ABC) for requirements and reviews (Japanese/English)
 
 ---
 
